@@ -7,6 +7,6 @@ Welcome to the MLOpt wiki!
 
 # Architecture
 * [X86](https://github.com/erlv/MLOpt/wiki/X86) 
-* ARM
+* [ARM](https://github.com/erlv/MLOpt/wiki/ARM)
 * GPU
 * DSP
