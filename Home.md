@@ -10,3 +10,7 @@ Welcome to the MLOpt wiki!
 * [ARM](https://github.com/erlv/MLOpt/wiki/ARM)
 * GPU
 * DSP
+
+
+# Resources
+* [Deep Learning Resources](https://github.com/erlv/MLOpt/wiki/deeplearning)
